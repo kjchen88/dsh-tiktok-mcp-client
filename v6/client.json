@@ -1,0 +1,10 @@
+{
+  "client_id": "https://kjchen88.github.io/dsh-tiktok-mcp-client/v6/client.json",
+  "client_name": "DeepSeek Harness",
+  "client_uri": "https://kjchen88.github.io/dsh-tiktok-mcp-client/",
+  "redirect_uris": ["http://127.0.0.1:54352/mcp/oauth/callback/2eb1c1bf40248c873599f2ab03587f804491ad4698f0af2d09f36a742ced5370"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "application_type": "native",
+  "token_endpoint_auth_method": "none"
+}
