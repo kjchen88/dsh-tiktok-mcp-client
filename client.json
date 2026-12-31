@@ -1,5 +1,5 @@
 {
-  "client_id": "https://cdn.jsdelivr.net/gh/kjchen88/dsh-tiktok-mcp-client@main/client.json",
+  "client_id": "https://kjchen88.github.io/dsh-tiktok-mcp-client/client.json",
   "client_name": "DeepSeek Harness",
   "client_uri": "https://github.com/deepseek-ai/deepseek-harness",
   "application_type": "native",
